@@ -359,7 +359,7 @@
     if (e.qty <= 0) cart.delete(key); else cart.set(key, e);
     renderCart();
   }
-  const DELIVERY_FEE = 35;  // رسوم توصيل ثابتة
+  const DELIVERY_FEE = 40;  // رسوم توصيل ثابتة
   function cartTotal() { return [...cart.values()].reduce((s,e) => s + e.price*e.qty, 0); }
 
   function renderCart() {
